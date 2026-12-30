@@ -2,7 +2,29 @@
 ```
 dotnet run // builds and runs a project
 dotnet new console // make project
+```
 
+```
+switch (args[0]) { 
+  case "add": ... break; 
+  default: ... break; 
+  }
+```
+
+
+```
+// args is a string[]
+// dotnet run -- Ada Lovelace
+// Hello, Ada! You passed 2 words.
+
+if (args.Length == 0)
+{
+    Console.WriteLine("Who should I greet?");
+}
+else
+{
+    Console.WriteLine($"Hello, {args[0]}! You passed {args.Length} words.");
+}
 ```
 
 ```
