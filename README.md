@@ -2,6 +2,7 @@
 ```
 dotnet run // builds and runs a project
 dotnet new console // make project
+dotnet run -- a b // 
 ```
 
 ```
