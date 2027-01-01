@@ -26,6 +26,29 @@ else
 {
     Console.WriteLine($"Hello, {args[0]}! You passed {args.Length} words.");
 }
+
+
+```
+
+```
+var count = 0;
+var total = 0m;
+
+
+if(args.Length == 0){
+    Console.WriteLine("Expense Tracker");
+    Console.WriteLine($"{count} expenses");
+    Console.WriteLine($"Total: {total:F2}");
+} else {
+    switch(args[0]){
+        case "add":
+            Console.WriteLine($"Added {args[1]}: {args[2]}");
+            break;
+        default:
+            Console.WriteLine($"Unknown command: {args[0]}");
+            break;
+    }
+}
 ```
 
 ```
